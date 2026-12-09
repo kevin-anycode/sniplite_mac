@@ -50,7 +50,7 @@ sniplite for macOS 是 [sniplite](https://github.com/MrTangLuyao/sniplite) 的�
 <p align="center"><sub>录屏栏：格式、帧率、声音、指针、点击高亮、倒计时。</sub></p>
 </details>
 
-## 它解决的是“截完之后”
+## 截完之后
 
 - **F1 就绪** — 冻结全部显示器，拖拽选区或点击窗口，选完直接进入编辑。
 - **完整标注** — 矩形、椭圆、直线、箭头、画笔、记号笔、马赛克、文字、序号、聚光灯、放大镜；撤销/重做、拖拽移动、调整选区。
@@ -156,7 +156,7 @@ sniplite for macOS 是 [sniplite](https://github.com/MrTangLuyao/sniplite) 的�
 | 截屏 | DXGI / GDI | ScreenCaptureKit |
 | OCR | PaddleOCR 可选模块 | 系统 Vision，内置离线 |
 | 录屏 | MP4 / WMV / GIF | MP4（H.264）/ GIF；WMV 是 Windows 编码，macOS 不支持 |
-| 长截图 | 自动滚动 + 拼接 | 自动滚动 + 拼接；结果进入结果窗口，可再“Edit image”标注 |
+| 长图 | 自动滚动 + 拼接 | 自动滚动 + 拼接；结果进入结果窗口，可再“Edit image”标注 |
 | 安装 | EXE / 便携版 | 通用 DMG / ZIP；ad-hoc 签名，未公证 |
 | 更新 | 应用内检查 GitHub Release | 从本仓库 Releases 手动下载 |
 
