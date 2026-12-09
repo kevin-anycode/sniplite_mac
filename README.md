@@ -77,13 +77,21 @@ sniplite for macOS 是 [sniplite](https://github.com/MrTangLuyao/sniplite) 的�
 **推荐直接下载 DMG：** 打开后把 `Sniplite.app` 拖进 `Applications`。
 也可以下载 ZIP 解压到任意位置。
 
+**GitHub Releases：**
+
 - [Sniplite-macOS-universal.dmg](https://github.com/kevin-anycode/sniplite_mac/releases/latest/download/Sniplite-macOS-universal.dmg)
 - [Sniplite-macOS-universal.zip](https://github.com/kevin-anycode/sniplite_mac/releases/latest/download/Sniplite-macOS-universal.zip)
 - [SHA256SUMS.txt](https://github.com/kevin-anycode/sniplite_mac/releases/latest/download/SHA256SUMS.txt)
 
+**Gitee 镜像（国内下载更快）：**
+
+- [Sniplite-macOS-universal.dmg](https://gitee.com/kevin-anycode/sniplite_mac/releases/download/v1.0.0/Sniplite-macOS-universal.dmg)
+- [Sniplite-macOS-universal.zip](https://gitee.com/kevin-anycode/sniplite_mac/releases/download/v1.0.0/Sniplite-macOS-universal.zip)
+- [SHA256SUMS.txt](https://gitee.com/kevin-anycode/sniplite_mac/releases/download/v1.0.0/SHA256SUMS.txt)
+
 **源码仓库：** [GitHub](https://github.com/kevin-anycode/sniplite_mac) · [Gitee 镜像](https://gitee.com/kevin-anycode/sniplite_mac)
 
-> Gitee 仓库同步源码与标签；安装包仍从 GitHub Releases 下载。
+> 两个仓库的 v1.0.0 安装包内容一致，可任选线路下载。
 
 下载后可以校验：
 
