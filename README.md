@@ -225,6 +225,15 @@ assets/readme/README 视觉素材
 
 </details>
 
+## 赞助支持
+
+如果 sniplite 对你有帮助，欢迎点个 **Star ⭐**。赞赏完全自愿，你的支持是持续更新的动力。
+
+<p align="center">
+  <a href="https://ifdian.net/a/anycode"><img src="assets/sponsor/wechat-qr.png" width="300" alt="微信赞赏码，点击前往爱发电"></a>
+</p>
+<p align="center"><sub>微信赞赏码 · 也可以点击图片前往 <a href="https://ifdian.net/a/anycode">爱发电</a></sub></p>
+
 ## 致谢
 
 - 原项目 [sniplite](https://github.com/MrTangLuyao/sniplite)，MIT，作者 MrTangLuyao 与贡献者：功能设定、交互、视觉语言和语言文本的来源。
