@@ -1,0 +1,58 @@
+name: Sniplite
+options:
+  bundleIdPrefix: com.sniplite
+  deploymentTarget:
+    macOS: "14.0"
+  xcodeVersion: "16.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MACOSX_DEPLOYMENT_TARGET: "14.0"
+    CODE_SIGN_STYLE: Manual
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGNING_REQUIRED: NO
+    CODE_SIGNING_ALLOWED: YES
+    ENABLE_HARDENED_RUNTIME: NO
+    SWIFT_STRICT_CONCURRENCY: minimal
+    CLANG_ENABLE_MODULES: YES
+    OTHER_SWIFT_FLAGS: "-Xfrontend -strict-concurrency=minimal"
+targets:
+  Sniplite:
+    type: application
+    platform: macOS
+    sources:
+      - path: Sniplite
+        excludes:
+          - "Info.plist"
+          - "Sniplite.entitlements"
+    info:
+      path: Sniplite/Info.plist
+      properties:
+        CFBundleDisplayName: sniplite
+        CFBundleName: sniplite
+        CFBundleShortVersionString: "1.0.0"
+        CFBundleVersion: "1"
+        LSMinimumSystemVersion: "14.0"
+        LSUIElement: true
+        LSApplicationCategoryType: public.app-category.utilities
+        NSMicrophoneUsageDescription: sniplite records the microphone when you ask it to.
+        NSScreenCaptureUsageDescription: sniplite captures the screen to take screenshots and record video.
+        NSAccessibilityUsageDescription: sniplite reads on-screen elements to make selecting windows easier.
+        NSAppleEventsUsageDescription: sniplite can control apps for scrolling capture.
+        NSHumanReadableCopyright: "MIT licensed. A macOS port inspired by sniplite."
+        CFBundleIconFile: AppIcon
+        NSPrincipalClass: NSApplication
+        NSSupportsAutomaticGraphicsSwitching: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sniplite.mac
+        PRODUCT_NAME: Sniplite
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: NO
+        INFOPLIST_FILE: Sniplite/Info.plist
+    entitlements:
+      path: Sniplite/Sniplite.entitlements
+      properties:
+        com.apple.security.app-sandbox: false

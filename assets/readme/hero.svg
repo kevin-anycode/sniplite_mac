@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">sniplite for macOS</title>
+  <desc id="desc">A native macOS screenshot and pin tool: capture, annotate, pin, read text, scroll-capture and record. The hero shows a selection frame, annotation tools and the F1 shortcut.</desc>
+
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#090d13"/>
+      <stop offset="1" stop-color="#111a28"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#1a8cff" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#1a8cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2440"/>
+      <stop offset="0.55" stop-color="#6b4468"/>
+      <stop offset="1" stop-color="#c08478"/>
+    </linearGradient>
+    <linearGradient id="skyline" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8f6a89"/>
+      <stop offset="1" stop-color="#4b3657"/>
+    </linearGradient>
+    <clipPath id="screenClip">
+      <rect x="680" y="52" width="456" height="316" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="420" rx="28" fill="url(#bg)"/>
+  <circle cx="1010" cy="30" r="300" fill="url(#glow)"/>
+
+  <!-- identity -->
+  <g id="title-block">
+    <circle cx="70" cy="56" r="5" fill="#1a8cff"/>
+    <text x="86" y="63" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="18" font-weight="600" letter-spacing="2.6" fill="#91a2ba">MACOS SCREENSHOT &amp; PIN TOOL</text>
+
+    <text x="62" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="92" font-weight="700" letter-spacing="-3.5" fill="#f7fafc">sniplite</text>
+    <rect x="402" y="120" width="102" height="38" rx="19" fill="none" stroke="#2b415e" stroke-width="1.5"/>
+    <text x="453" y="145" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#8ec7ff">macOS</text>
+
+    <text x="64" y="226" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="30" font-weight="600" fill="#dce7f5">截屏、标注、贴图、OCR、长截图、录屏。</text>
+    <text x="64" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="19" fill="#8b9bb1">One key. Select, annotate, pin, read, record.</text>
+
+    <!-- F1 keycap -->
+    <rect x="64" y="301" width="62" height="42" rx="9" fill="#121c2a" stroke="#2c4260" stroke-width="1.5"/>
+    <rect x="64" y="337" width="62" height="6" rx="3" fill="#1a2a3f"/>
+    <text x="95" y="329" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="20" font-weight="700" fill="#f5f8fc">F1</text>
+    <text x="142" y="328" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Segoe UI', sans-serif" font-size="19" fill="#aab8ca">开始一次截屏</text>
+
+    <!-- metadata chips -->
+    <g id="chips" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="17" fill="#c0ccda">
+      <rect x="64" y="363" width="184" height="32" rx="16" fill="#101926" stroke="#22334a"/>
+      <text x="156" y="385" text-anchor="middle">Swift + SwiftUI</text>
+      <rect x="258" y="363" width="130" height="32" rx="16" fill="#101926" stroke="#22334a"/>
+      <text x="323" y="385" text-anchor="middle">macOS 14+</text>
+      <rect x="398" y="363" width="116" height="32" rx="16" fill="#101926" stroke="#22334a"/>
+      <text x="456" y="385" text-anchor="middle">Universal</text>
+      <rect x="524" y="363" width="78" height="32" rx="16" fill="#101926" stroke="#22334a"/>
+      <text x="563" y="385" text-anchor="middle">MIT</text>
+    </g>
+  </g>
+
+  <!-- native material: a capture being edited -->
+  <g id="capture-artifact">
+    <rect x="680" y="52" width="456" height="316" rx="18" fill="#111823" stroke="#22334a" stroke-width="1.5"/>
+    <g clip-path="url(#screenClip)">
+      <rect x="680" y="52" width="456" height="316" fill="url(#shot)"/>
+      <!-- distant hills -->
+      <path d="M680 260 C 760 205, 830 235, 900 210 C 980 182, 1040 225, 1136 198 L1136 368 L680 368 Z" fill="url(#skyline)" opacity="0.85"/>
+      <circle cx="1020" cy="176" r="34" fill="#ffe5a8" opacity="0.9"/>
+      <!-- browser-ish window behind -->
+      <rect x="704" y="72" width="232" height="20" rx="5" fill="#0e1622" opacity="0.55"/>
+      <rect x="704" y="92" width="360" height="90" rx="4" fill="#f5f6f8" opacity="0.88"/>
+      <rect x="722" y="106" width="128" height="8" rx="4" fill="#6c7686"/>
+      <rect x="722" y="124" width="182" height="6" rx="3" fill="#aab2be"/>
+      <rect x="722" y="140" width="154" height="6" rx="3" fill="#aab2be"/>
+    </g>
+
+    <!-- selection -->
+    <rect x="720" y="126" width="314" height="174" fill="none" stroke="#1a8cff" stroke-width="2.5"/>
+    <g fill="#ffffff" stroke="#1a8cff" stroke-width="1.5">
+      <rect x="715" y="121" width="10" height="10" rx="1"/>
+      <rect x="872" y="121" width="10" height="10" rx="1"/>
+      <rect x="1029" y="121" width="10" height="10" rx="1"/>
+      <rect x="715" y="208" width="10" height="10" rx="1"/>
+      <rect x="1029" y="208" width="10" height="10" rx="1"/>
+      <rect x="715" y="295" width="10" height="10" rx="1"/>
+      <rect x="872" y="295" width="10" height="10" rx="1"/>
+      <rect x="1029" y="295" width="10" height="10" rx="1"/>
+    </g>
+
+    <!-- size tag -->
+    <rect x="720" y="98" width="106" height="22" rx="4" fill="#090d13" opacity="0.92"/>
+    <text x="731" y="113" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14" fill="#f2f6fb">820 × 460</text>
+
+    <!-- annotations inside the selection -->
+    <circle cx="918" cy="208" r="38" fill="none" stroke="#e53935" stroke-width="6"/>
+    <path d="M786 264 L856 226" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+    <path d="M856 226 L842 222 M856 226 L850 239" stroke="#ffd166" stroke-width="6" stroke-linecap="round" fill="none"/>
+    <circle cx="978" cy="150" r="16" fill="#1e88e5"/>
+    <text x="978" y="156" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, sans-serif" font-size="15" font-weight="600" fill="#ffffff">1</text>
+
+    <!-- cursor crosshair -->
+    <g stroke="#ffffff" stroke-width="2">
+      <path d="M872 190 L872 220 M857 205 L887 205"/>
+    </g>
+    <circle cx="872" cy="205" r="2" fill="#1a8cff"/>
+
+    <!-- mini toolbar -->
+    <rect x="720" y="312" width="300" height="34" rx="6" fill="#1b2533" stroke="#3a4c63" stroke-width="1"/>
+    <g fill="#c6d2e0">
+      <rect x="732" y="323" width="11" height="11" rx="2"/>
+      <rect x="752" y="323" width="11" height="11" rx="5"/>
+      <rect x="772" y="327" width="14" height="2.5" rx="1.2"/>
+      <rect x="793" y="323" width="11" height="11" rx="2"/>
+      <rect x="813" y="323" width="11" height="11" rx="2"/>
+      <rect x="833" y="323" width="11" height="11" rx="2"/>
+      <rect x="853" y="323" width="11" height="11" rx="2"/>
+    </g>
+    <g fill="#f2c94c">
+      <rect x="873" y="323" width="11" height="11" rx="2"/>
+      <rect x="893" y="323" width="11" height="11" rx="2"/>
+    </g>
+    <circle cx="1001" cy="329" r="9" fill="#1a8cff"/>
+    <path d="M996 329 L1000 333 L1007 325" stroke="#ffffff" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
