@@ -7,7 +7,7 @@
   <a href="https://github.com/kevin-anycode/sniplite_mac/releases/latest/download/Sniplite-macOS-universal.zip"><img src="https://img.shields.io/badge/Download-.zip-2B3445?style=for-the-badge&logo=github&logoColor=white&labelColor=0B0F14" alt="Download the ZIP"></a>
 </p>
 
-<p align="center"><sub>Universal binary · Apple Silicon + Intel · macOS 14+ · MIT</sub></p>
+<p align="center"><sub>Universal binary · Apple Silicon + Intel · macOS 14+ · MIT · <a href="https://gitee.com/kevin-anycode/sniplite_mac">Gitee 镜像</a></sub></p>
 
 <p align="center">
   <a href="https://github.com/kevin-anycode/sniplite_mac/releases/latest"><img src="https://img.shields.io/github/v/release/kevin-anycode/sniplite_mac?style=flat-square&color=1A8CFF&label=release" alt="Latest release"></a>
@@ -80,6 +80,10 @@ sniplite for macOS 是 [sniplite](https://github.com/MrTangLuyao/sniplite) 的�
 - [Sniplite-macOS-universal.dmg](https://github.com/kevin-anycode/sniplite_mac/releases/latest/download/Sniplite-macOS-universal.dmg)
 - [Sniplite-macOS-universal.zip](https://github.com/kevin-anycode/sniplite_mac/releases/latest/download/Sniplite-macOS-universal.zip)
 - [SHA256SUMS.txt](https://github.com/kevin-anycode/sniplite_mac/releases/latest/download/SHA256SUMS.txt)
+
+**源码仓库：** [GitHub](https://github.com/kevin-anycode/sniplite_mac) · [Gitee 镜像](https://gitee.com/kevin-anycode/sniplite_mac)
+
+> Gitee 仓库同步源码与标签；安装包仍从 GitHub Releases 下载。
 
 下载后可以校验：
 
