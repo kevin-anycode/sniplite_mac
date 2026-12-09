@@ -19,6 +19,8 @@
 
 **按下 F1，截下屏幕。然后标注它、贴住它、读出它的文字、把它滚成一张长图，或者录下来。**
 
+*A native macOS screenshot, annotation, pin, OCR, scrolling-capture and recording tool.*
+
 sniplite for macOS 是 [sniplite](https://github.com/MrTangLuyao/sniplite) 的原生 macOS 重写版。原版是 Windows 上用汇编和 C 写的小工具；这一版用 **Swift + SwiftUI + AppKit** 重写，不套壳、不依赖 Windows 程序。
 
 它不是只有“截屏 + 贴图”两个按钮。选区完成之后，工具栏、属性栏、标注、OCR、长截图和录屏都已经在同一块画布上。
@@ -78,6 +80,12 @@ sniplite for macOS 是 [sniplite](https://github.com/MrTangLuyao/sniplite) 的�
 - [Sniplite-macOS-universal.dmg](https://github.com/kevin-anycode/sniplite_mac/releases/latest/download/Sniplite-macOS-universal.dmg)
 - [Sniplite-macOS-universal.zip](https://github.com/kevin-anycode/sniplite_mac/releases/latest/download/Sniplite-macOS-universal.zip)
 - [SHA256SUMS.txt](https://github.com/kevin-anycode/sniplite_mac/releases/latest/download/SHA256SUMS.txt)
+
+下载后可以校验：
+
+```sh
+shasum -a 256 -c SHA256SUMS.txt
+```
 
 > **关于首次打开**
 >
